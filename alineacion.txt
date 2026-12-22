@@ -1,0 +1,19 @@
+Equipo: Real Madrid
+
+Titulares:
+1. Courtois
+2. Carvajal
+3. Militão
+4. Rüdiger
+5. Mendy
+6. Valverde
+7. Camavinga
+8. Bellingham
+9. Vinícius Jr.
+10. Mbappé
+11. Rodrygo
+
+Suplentes:
+1. Messi
+2. Arda Güler
+3. Brahim Díaz
